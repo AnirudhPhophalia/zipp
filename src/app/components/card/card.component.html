@@ -1,0 +1,8 @@
+<div class="w-44 h-28 perspective-800" (click)="flip()">
+  <div class="card-inner" [class.flipped]="flipped">
+    <div class="card-front p-3 rounded-lg shadow"> <h4 class="font-bold">{{title}}</h4>
+      <p class="text-sm">Tap to flip</p>
+    </div>
+    <div class="card-back p-3 rounded-lg shadow"> <p class="text-sm">{{content}}</p> </div>
+  </div>
+</div>

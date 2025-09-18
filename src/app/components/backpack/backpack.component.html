@@ -1,0 +1,9 @@
+<p-card class="w-96 h-96 flex flex-col items-center justify-center gap-6">
+  <ng-template pTemplate="header">
+    <div class="text-2xl font-bold">Anirudh Thapar</div>
+    <div class="text-base mb-2">Hello</div>
+  </ng-template>
+  <div class="grid grid-cols-2 gap-3 mt-4">
+    <app-zipper *ngFor="let z of zips" [label]="z.label" (clicked)="onZipClick(z)"></app-zipper>
+  </div>
+</p-card>
